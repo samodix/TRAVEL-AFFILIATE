@@ -1,7 +1,7 @@
 # TRAVEL-AFFILIATE — Morocco Trip Finder
 
 [![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-blue)]()
-[![Lot](https://img.shields.io/badge/lot-1%20installation%20structure-green)]()
+[![Lot](https://img.shields.io/badge/lot-2%20cpt%20affiliation-green)]()
 
 **Morocco Trip Finder** est une plateforme web WordPress dédiée à l'affiliation touristique pour le Maroc. Le site aide les voyageurs internationaux à organiser leur séjour (hébergements, activités, circuits, transferts, location de voiture, eSIM, assurance) en comparant les meilleures offres via des liens affiliés.
 
@@ -33,6 +33,7 @@ Toute la documentation du projet se trouve dans le dossier [`/docs`](docs/) :
 | [07_ROADMAP_LOTS.md](docs/07_ROADMAP_LOTS.md) | Roadmap et lots de développement |
 | [08_AI_WORKFLOW.md](docs/08_AI_WORKFLOW.md) | Workflow IA et règles de collaboration |
 | [09_LOT_1_INSTALLATION_STRUCTURE.md](docs/09_LOT_1_INSTALLATION_STRUCTURE.md) | Installation WordPress et structure de base |
+| [10_LOT_2_CPT_AFFILIATION.md](docs/10_LOT_2_CPT_AFFILIATION.md) | CPT, taxonomies, ACF, templates et affiliation |
 
 ## Lots de développement
 
