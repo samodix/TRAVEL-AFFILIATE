@@ -1,9 +1,11 @@
-# TRAVEL-AFFILIATE — Morocco Trip Finder
+# ATLAS NOMAD — Morocco Trip Finder
 
 [![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-blue)]()
-[![Lot](https://img.shields.io/badge/lot-2%20cpt%20affiliation-green)]()
+[![Lot](https://img.shields.io/badge/lot-2.5-wordpress%20local%20branding-green)]()
 
-**Morocco Trip Finder** est une plateforme web WordPress dédiée à l'affiliation touristique pour le Maroc. Le site aide les voyageurs internationaux à organiser leur séjour (hébergements, activités, circuits, transferts, location de voiture, eSIM, assurance) en comparant les meilleures offres via des liens affiliés.
+> **Marque publique :** ATLAS NOMAD — *Voyages immersifs au Maroc, entre désert, culture et élégance.*
+
+**ATLAS NOMAD** (projet interne : TRAVEL-AFFILIATE) est une plateforme web WordPress dédiée à l'affiliation touristique pour le Maroc. Le site aide les voyageurs internationaux à organiser leur séjour (hébergements, activités, circuits, transferts, location de voiture, eSIM, assurance) en comparant les meilleures offres via des liens affiliés.
 
 ## Marchés cibles
 
@@ -34,6 +36,8 @@ Toute la documentation du projet se trouve dans le dossier [`/docs`](docs/) :
 | [08_AI_WORKFLOW.md](docs/08_AI_WORKFLOW.md) | Workflow IA et règles de collaboration |
 | [09_LOT_1_INSTALLATION_STRUCTURE.md](docs/09_LOT_1_INSTALLATION_STRUCTURE.md) | Installation WordPress et structure de base |
 | [10_LOT_2_CPT_AFFILIATION.md](docs/10_LOT_2_CPT_AFFILIATION.md) | CPT, taxonomies, ACF, templates et affiliation |
+| [11_LOCAL_WORDPRESS_SETUP.md](docs/11_LOCAL_WORDPRESS_SETUP.md) | Installation WordPress locale |
+| [12_BRAND_GUIDELINES_ATLAS_NOMAD.md](docs/12_BRAND_GUIDELINES_ATLAS_NOMAD.md) | Charte graphique ATLAS NOMAD |
 
 ## Lots de développement
 

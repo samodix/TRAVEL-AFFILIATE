@@ -1,23 +1,44 @@
 /* =============================================
-   Morocco Trip Finder — Main Stylesheet
-   Version: 0.1.0
+   ATLAS NOMAD — Morocco Trip Finder
+   Version: 0.2.5
+   Brand: ATLAS NOMAD
    ============================================= */
 
-/* --- Variables --- */
+/* --- Variables - Charte ATLAS NOMAD --- */
 :root {
-    --color-primary:       #0F172A;
-    --color-secondary:     #1E3A8A;
-    --color-accent:        #C96F45;
-    --color-sand:          #F5E6C8;
-    --color-light:         #FAF7F0;
+    /* Marque */
+    --mtaf-color-sable:       #C96E30;
+    --mtaf-color-terracotta:  #D9B38C;
+    --mtaf-color-oasis:       #2E8C99;
+    --mtaf-color-palm:        #4F6B4A;
+    --mtaf-color-ivory:       #F7F2EA;
+    --mtaf-color-charcoal:    #1F2937;
+
+    --mtaf-color-primary:     #C96E30;
+    --mtaf-color-secondary:   #2E8C99;
+    --mtaf-color-accent:      #D9B38C;
+    --mtaf-color-background:  #F7F2EA;
+    --mtaf-color-text:        #1F2937;
+
+    --mtaf-font-heading:      "Cinzel", "Cinzel Sans", Georgia, serif;
+    --mtaf-font-body:         "Montserrat", Arial, sans-serif;
+
+    /* Aliases retrocompatibles (utilisés dans les templates existants) */
+    --color-primary:       #1F2937;
+    --color-secondary:     #2E8C99;
+    --color-accent:        #C96E30;
+    --color-sand:          #D9B38C;
+    --color-light:         #F7F2EA;
     --color-text:          #1F2937;
     --color-text-light:    #6B7280;
     --color-white:         #FFFFFF;
     --color-border:        #E5E7EB;
 
-    --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    --font-heading: 'Georgia', 'Times New Roman', serif;
+    /* Polices (alias) */
+    --font-primary: var(--mtaf-font-body);
+    --font-heading: var(--mtaf-font-heading);
 
+    /* Espacement / Structure */
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 2rem;
