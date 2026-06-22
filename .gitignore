@@ -66,3 +66,7 @@ composer.lock
 
 # Temp / unwanted files
 55d3906f-5bc6-4a30-ab75-20daadc4df2d.png
+
+# SSH keys / secrets
+*.pem
+*.key

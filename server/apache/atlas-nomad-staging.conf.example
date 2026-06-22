@@ -1,0 +1,31 @@
+<VirtualHost *:80>
+    # Nom du serveur — À MODIFIER selon votre configuration
+    # En staging sans domaine, commenter ServerName et ServerAlias
+    # ServerName staging.atlas-nomad.com
+    # ServerAlias www.staging.atlas-nomad.com
+
+    DocumentRoot /var/www/atlas-nomad
+
+    <Directory /var/www/atlas-nomad>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+    # Permaliens WordPress
+    <IfModule mod_rewrite.c>
+        RewriteEngine On
+        RewriteRule ^index\.php$ - [L]
+        RewriteCond %{REQUEST_FILENAME} !-f
+        RewriteCond %{REQUEST_FILENAME} !-d
+        RewriteRule . /index.php [L]
+    </IfModule>
+
+    # Logs
+    ErrorLog ${APACHE_LOG_DIR}/atlas-nomad-error.log
+    CustomLog ${APACHE_LOG_DIR}/atlas-nomad-access.log combined
+
+    # Sécurité : cacher la version Apache
+    ServerTokens Prod
+    ServerSignature Off
+</VirtualHost>

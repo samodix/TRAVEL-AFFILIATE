@@ -119,6 +119,14 @@ Les visuels doivent évoquer :
 
 ---
 
+## Référence visuelle source
+
+Un fichier source graphique est présent à la racine du projet :
+- `55d3906f-5bc6-4a30-ab75-20daadc4df2d.png`
+- Contient une planche graphique (logo, couleurs, univers visuel) pour la marque ATLAS NOMAD.
+- Ce fichier est versionné dans le dépôt et sert de référence pour les décisions de design.
+- **Recommandation :** le déplacer vers `docs/assets/atlas-nomad-brand-board.png` dans un prochain lot de refactoring.
+
 ## Évolution
 
 Cette charte est un document vivant. Elle sera enrichie dans LOT 3 (design final de la homepage) avec :

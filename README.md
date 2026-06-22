@@ -1,7 +1,7 @@
 # ATLAS NOMAD — Morocco Trip Finder
 
 [![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-blue)]()
-[![Lot](https://img.shields.io/badge/lot-2.5-wordpress%20local%20branding-green)]()
+[![Lot](https://img.shields.io/badge/lot-2.6-google%20cloud%20staging-green)]()
 
 > **Marque publique :** ATLAS NOMAD — *Voyages immersifs au Maroc, entre désert, culture et élégance.*
 
@@ -38,6 +38,7 @@ Toute la documentation du projet se trouve dans le dossier [`/docs`](docs/) :
 | [10_LOT_2_CPT_AFFILIATION.md](docs/10_LOT_2_CPT_AFFILIATION.md) | CPT, taxonomies, ACF, templates et affiliation |
 | [11_LOCAL_WORDPRESS_SETUP.md](docs/11_LOCAL_WORDPRESS_SETUP.md) | Installation WordPress locale |
 | [12_BRAND_GUIDELINES_ATLAS_NOMAD.md](docs/12_BRAND_GUIDELINES_ATLAS_NOMAD.md) | Charte graphique ATLAS NOMAD |
+| [13_GOOGLE_CLOUD_STAGING_DEPLOYMENT.md](docs/13_GOOGLE_CLOUD_STAGING_DEPLOYMENT.md) | Déploiement staging Google Cloud |
 
 ## Lots de développement
 
@@ -45,6 +46,13 @@ Le projet est découpé en 10 lots numérotés de LOT 0 (documentation) à LOT 1
 Chaque lot correspond à une branche Git dédiée nommée `lot-N-nom-du-lot`.
 
 Voir la [roadmap complète](docs/07_ROADMAP_LOTS.md) pour le détail.
+
+---
+
+## Environnement staging
+
+Un environnement de préproduction est prévu sur **Google Cloud Compute Engine** (VM e2-small, Ubuntu, Apache, PHP 8.1+, MariaDB).  
+Voir le guide de déploiement : [docs/13_GOOGLE_CLOUD_STAGING_DEPLOYMENT.md](docs/13_GOOGLE_CLOUD_STAGING_DEPLOYMENT.md)
 
 ---
 
