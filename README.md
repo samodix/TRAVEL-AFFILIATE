@@ -1,1 +1,45 @@
-# TRAVEL-AFFILIATE
+# TRAVEL-AFFILIATE — Morocco Trip Finder
+
+[![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-blue)]()
+[![Lot](https://img.shields.io/badge/lot-0%20cahier%20des%20charges-green)]()
+
+**Morocco Trip Finder** est une plateforme web WordPress dédiée à l'affiliation touristique pour le Maroc. Le site aide les voyageurs internationaux à organiser leur séjour (hébergements, activités, circuits, transferts, location de voiture, eSIM, assurance) en comparant les meilleures offres via des liens affiliés.
+
+## Marchés cibles
+
+- France
+- Royaume-Uni
+- États-Unis
+- Allemagne
+- Espagne
+
+## Langues
+
+Français · Anglais · Allemand · Espagnol
+
+## Documentation
+
+Toute la documentation du projet se trouve dans le dossier [`/docs`](docs/) :
+
+| Fichier | Description |
+|---|---|
+| [00_PROJECT_BRIEF.md](docs/00_PROJECT_BRIEF.md) | Résumé exécutif et vision |
+| [01_CAHIER_DES_CHARGES.md](docs/01_CAHIER_DES_CHARGES.md) | Cahier des charges complet |
+| [02_FUNCTIONAL_SCOPE.md](docs/02_FUNCTIONAL_SCOPE.md) | Périmètre fonctionnel détaillé |
+| [03_WORDPRESS_ARCHITECTURE.md](docs/03_WORDPRESS_ARCHITECTURE.md) | Architecture technique WordPress |
+| [04_CONTENT_STRATEGY.md](docs/04_CONTENT_STRATEGY.md) | Stratégie de contenu par marché |
+| [05_AFFILIATION_STRATEGY.md](docs/05_AFFILIATION_STRATEGY.md) | Stratégie d'affiliation et tracking |
+| [06_SEO_MULTILINGUAL_STRATEGY.md](docs/06_SEO_MULTILINGUAL_STRATEGY.md) | SEO et stratégie multilingue |
+| [07_ROADMAP_LOTS.md](docs/07_ROADMAP_LOTS.md) | Roadmap et lots de développement |
+| [08_AI_WORKFLOW.md](docs/08_AI_WORKFLOW.md) | Workflow IA et règles de collaboration |
+
+## Lots de développement
+
+Le projet est découpé en 10 lots numérotés de LOT 0 (documentation) à LOT 10 (pré-lancement).  
+Chaque lot correspond à une branche Git dédiée nommée `lot-N-nom-du-lot`.
+
+Voir la [roadmap complète](docs/07_ROADMAP_LOTS.md) pour le détail.
+
+---
+
+*Documentation générée dans le cadre du projet TRAVEL-AFFILIATE — Morocco Trip Finder.*
