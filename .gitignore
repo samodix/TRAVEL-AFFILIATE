@@ -1,0 +1,65 @@
+# WordPress
+wp-config.php
+wp-config-sample.php
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/debug.log
+wp-content/ai1wm-backups/
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+
+# Dependencies
+node_modules/
+vendor/
+bower_components/
+
+# Build artifacts
+dist/
+build/
+
+# Logs
+*.log
+logs/
+error_log
+
+# Cache
+.cache/
+*.cache
+
+# PHP
+*.swp
+*.swo
+*.sess
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.classpath
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+~*.*
+
+# Composer
+composer.lock
+
+# Git
+*.orig
+*.merge_*
